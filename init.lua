@@ -1,3 +1,3 @@
 rex.set("resume.trust.kimi", {
-  command = { "kimi-code", "--session", rex.match.uuid { prefix = "session_" } },
+  command = { { "kimi-code", "kimi" }, { "-r", "--session" }, rex.match.uuid { prefix = "session_" } },
 })
